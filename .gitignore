@@ -1,0 +1,14 @@
+# Build output
+/_Bin/
+/_Build/
+
+# Visual Studio local state
+.vs/
+*.user
+*.suo
+*.ncb
+*.aps
+ipch/
+
+# Do not add *.lib or *.dll, or ignore folders named Debug/Release anywhere:
+# Tik/ and Lib_Network/ hold prebuilt libraries and headers the build needs.
